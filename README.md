@@ -113,13 +113,13 @@ Each row represents one must-play game:
 | `metascore` | integer | `99` |
 
 <!-- STATS_START -->
-🎮 **Total must-play games:** 346
+🎮 **Total must-play games:** 347
 
 ### Games by decade
 1990: 26
 2000: 181
 2010: 87
-2020: 52
+2020: 53
 
 ### Top 5 years (most must-plays)
 2000: 26
@@ -138,15 +138,15 @@ Each row represents one must-play game:
 96: 17
 97: 11
 98: 3
-99: 1
+99: 2
 
 ### Oldest must-play game
 - GoldenEye 007 (1997-08-25) — Metascore 96
 
 ### Newest must-play game
-- The Legend of Zelda: Ocarina of Time (2026-11-05) — Metascore 95
+- Grand Theft Auto VI (2026-11-19) — Metascore 99
 
-### Must-plays released 2020+ (52)
+### Must-plays released 2020+ (53)
 #### 2020
 - **Persona 5 Royal** (2020-03-31) — Metascore: 95 🌟 *Possible GOTY*
 - **The Last of Us Part II** (2020-06-19) — Metascore: 93
@@ -204,7 +204,8 @@ Each row represents one must-play game:
 - **Hollow Knight: Silksong** (2025-09-04) — Metascore: 90
 
 #### 2026
-- **The Legend of Zelda: Ocarina of Time** (2026-11-05) — Metascore: 95 🌟 *Possible GOTY*
+- **Grand Theft Auto VI** (2026-11-19) — Metascore: 99 🌟 *Possible GOTY*
+- **The Legend of Zelda: Ocarina of Time** (2026-11-05) — Metascore: 95
 - **Resident Evil 2: Deluxe Edition** (2026-10-16) — Metascore: 93
 - **Big Walk** (2026-08-04) — Metascore: 91
 - **DOOM: The Dark Ages - Revelations** (2026-07-07) — Metascore: 91
@@ -214,6 +215,7 @@ Each row represents one must-play game:
 - **Trails in the Sky 2nd Chapter** (2026-09-17) — Metascore: 90
 
 <!-- STATS_END -->
+
 
 
 
