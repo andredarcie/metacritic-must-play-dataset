@@ -113,24 +113,24 @@ Each row represents one must-play game:
 | `metascore` | integer | `99` |
 
 <!-- STATS_START -->
-🎮 **Total must-play games:** 347
+🎮 **Total must-play games:** 349
 
 ### Games by decade
 1990: 26
-2000: 181
+2000: 182
 2010: 87
-2020: 53
+2020: 54
 
 ### Top 5 years (most must-plays)
-2000: 26
-2001: 25
+2000: 27
+2001: 26
 2002: 21
 2003: 20
 2007: 18
 
 ### Metascore distribution
-90: 88
-91: 66
+90: 89
+91: 67
 92: 61
 93: 46
 94: 35
@@ -146,7 +146,7 @@ Each row represents one must-play game:
 ### Newest must-play game
 - Grand Theft Auto VI (2026-11-19) — Metascore 99
 
-### Must-plays released 2020+ (53)
+### Must-plays released 2020+ (54)
 #### 2020
 - **Persona 5 Royal** (2020-03-31) — Metascore: 95 🌟 *Possible GOTY*
 - **The Last of Us Part II** (2020-06-19) — Metascore: 93
@@ -188,8 +188,8 @@ Each row represents one must-play game:
 - **Final Fantasy VII Rebirth** (2024-02-29) — Metascore: 92
 - **UFO 50** (2024-09-18) — Metascore: 91
 - **Satisfactory** (2024-09-10) — Metascore: 91
-- **Balatro** (2024-02-20) — Metascore: 90
 - **Animal Well** (2024-05-09) — Metascore: 90
+- **Balatro** (2024-02-20) — Metascore: 90
 - **The Last of Us Part II Remastered** (2024-01-19) — Metascore: 90
 - **Tekken 8** (2024-01-26) — Metascore: 90
 
@@ -209,12 +209,14 @@ Each row represents one must-play game:
 - **Resident Evil 2: Deluxe Edition** (2026-10-16) — Metascore: 93
 - **Big Walk** (2026-08-04) — Metascore: 91
 - **DOOM: The Dark Ages - Revelations** (2026-07-07) — Metascore: 91
+- **Queen's Domain** (2026-10-30) — Metascore: 91
 - **Forza Horizon 6** (2026-05-19) — Metascore: 90
 - **Mina the Hollower** (2026-05-29) — Metascore: 90
 - **Elden Ring: Tarnished Edition** (2026-08-28) — Metascore: 90
 - **Trails in the Sky 2nd Chapter** (2026-09-17) — Metascore: 90
 
 <!-- STATS_END -->
+
 
 
 

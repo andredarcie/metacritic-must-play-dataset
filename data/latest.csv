@@ -8,8 +8,8 @@ rank,title,release_date,metascore
 6.,Super Mario Galaxy,2007-11-12,97
 7.,Grand Theft Auto V,2013-09-17,97
 8.,The Legend of Zelda: Breath of the Wild,2017-03-03,97
-9.,Perfect Dark (2000),2000-05-22,97
 9.,Tony Hawk's Pro Skater 3,2001-10-30,97
+9.,Perfect Dark (2000),2000-05-22,97
 11.,Red Dead Redemption 2,2018-10-26,97
 12.,Metroid Prime,2002-11-17,97
 13.,Grand Theft Auto III,2001-10-22,97
@@ -35,10 +35,10 @@ rank,title,release_date,metascore
 34.,Grand Theft Auto Double Pack,2003-11-04,96
 36.,Baldur's Gate II: Shadows of Amn,2000-09-24,95
 37.,Grand Theft Auto: San Andreas,2004-10-26,95
-38.,The Legend of Zelda: Ocarina of Time,2026-11-05,95
-39.,The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition,2025-06-05,95
-40.,Grand Theft Auto: Vice City,2002-10-29,95
-41.,LittleBigPlanet,2008-10-27,95
+38.,The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition,2025-06-05,95
+39.,Grand Theft Auto: Vice City,2002-10-29,95
+40.,LittleBigPlanet,2008-10-27,95
+42.,The Legend of Zelda: Ocarina of Time,2026-11-05,95
 43.,Halo 2,2004-11-09,95
 44.,Gran Turismo 3: A-Spec,2001-07-09,95
 45.,The Legend of Zelda: A Link to the Past / Four Swords,2002-12-03,95
@@ -71,8 +71,8 @@ rank,title,release_date,metascore
 74.,BioShock Infinite,2013-03-25,94
 75.,Halo 3,2007-09-25,94
 76.,Ninja Gaiden Black,2005-09-20,94
-77.,Jet Set Radio (2000),2000-10-30,94
 77.,Grim Fandango,1998-10-14,94
+77.,Jet Set Radio (2000),2000-10-30,94
 77.,Metal Gear Solid,1998-10-21,94
 77.,Super Mario Advance 4: Super Mario Bros. 3,2003-10-21,94
 81.,Tom Clancy's Splinter Cell: Chaos Theory,2005-03-28,94
@@ -106,9 +106,9 @@ rank,title,release_date,metascore
 111.,Persona 4 Golden,2012-11-20,93
 112.,Persona 5,2017-04-04,93
 113.,SSX 3,2003-10-20,93
-113.,Tom Clancy's Splinter Cell,2002-11-17,93
 113.,Homeworld,1999-08-31,93
 113.,Quake III Arena,2000-10-22,93
+113.,Tom Clancy's Splinter Cell,2002-11-17,93
 117.,Okami,2006-09-19,93
 118.,Fallout 3,2008-10-28,93
 119.,Gears of War 2,2008-11-07,93
@@ -120,8 +120,8 @@ rank,title,release_date,metascore
 125.,The Legend of Zelda: Skyward Sword,2011-11-20,93
 126.,Mario Kart: Super Circuit,2001-08-26,93
 127.,Rock Band 3,2010-10-26,93
-128.,Viewtiful Joe,2003-10-07,93
 128.,NBA 2K1,2000-11-01,93
+128.,Viewtiful Joe,2003-10-07,93
 130.,Hades,2020-09-17,93
 131.,Resident Evil 4,2023-03-24,93
 132.,Virtua Fighter 4: Evolution,2003-08-13,93
@@ -135,8 +135,8 @@ rank,title,release_date,metascore
 143.,Clair Obscur: Expedition 33,2025-04-24,92
 144.,Forza Horizon 4,2018-09-28,92
 145.,God of War III,2010-03-16,92
-146.,SSX Tricky,2001-11-05,92
 146.,NHL 2002,2001-09-24,92
+146.,SSX Tricky,2001-11-05,92
 146.,NFL 2K3,2002-08-21,92
 149.,Prince of Persia: The Sands of Time,2003-11-10,92
 150.,Uncharted 3: Drake's Deception,2011-11-01,92
@@ -151,8 +151,8 @@ rank,title,release_date,metascore
 161.,Celeste,2018-01-25,92
 162.,Forza Motorsport (2005),2005-05-03,92
 163.,Forza Horizon 5,2021-11-05,92
-164.,Vagrant Story,2000-05-16,92
 164.,Advance Wars,2001-09-09,92
+164.,Vagrant Story,2000-05-16,92
 166.,Blue Prince,2025-04-10,92
 168.,Team Fortress 2,2007-10-10,92
 169.,System Shock 2,1999-08-11,92
@@ -183,8 +183,8 @@ rank,title,release_date,metascore
 195.,Chrono Trigger,2008-11-25,92
 196.,Final Fantasy XIV: Endwalker,2021-12-07,92
 197.,Journey,2012-03-13,92
-198.,Conker's Bad Fur Day,2001-03-04,92
 198.,Medal of Honor (1999),1999-10-31,92
+198.,Conker's Bad Fur Day,2001-03-04,92
 200.,Rock Band 2,2008-09-14,92
 201.,Mario Kart 8 Deluxe,2017-04-28,92
 202.,The ICO & Shadow of the Colossus Collection,2011-09-27,92
@@ -203,8 +203,8 @@ rank,title,release_date,metascore
 218.,World of Warcraft: Wrath of the Lich King,2008-11-13,91
 219.,Metroid Prime Trilogy,2009-08-24,91
 221.,Madden NFL 2001,2000-10-23,91
-221.,Baldur's Gate,1998-12-21,91
 221.,Overwatch (2016),2016-05-23,91
+221.,Baldur's Gate,1998-12-21,91
 224.,Bayonetta 2,2014-10-24,91
 225.,Big Walk,2026-08-04,91
 226.,Klonoa 2: Lunatea's Veil,2001-07-25,91
@@ -243,107 +243,109 @@ rank,title,release_date,metascore
 267.,Planescape: Torment,1999-12-14,91
 268.,Gears of War 3,2011-09-20,91
 269.,Neverwinter Nights,2002-06-16,91
-270.,No One Lives Forever 2: A Spy in H.A.R.M.'s Way,2002-09-30,91
 270.,Castlevania: Aria of Sorrow,2003-05-06,91
+270.,No One Lives Forever 2: A Spy in H.A.R.M.'s Way,2002-09-30,91
 272.,Legacy of Kain: Soul Reaver,1999-08-13,91
 273.,Golden Sun,2001-11-11,91
 273.,DOOM: The Dark Ages - Revelations,2026-07-07,91
-275.,Disco Elysium,2019-10-15,91
-276.,World Soccer Winning Eleven 8 International,2005-02-01,91
-277.,The Legend of Zelda: A Link Between Worlds,2013-11-22,91
-279.,Castlevania: Circle of the Moon,2001-06-10,91
-280.,Resident Evil 2,2019-01-25,91
-281.,Donkey Kong Bananza,2025-07-17,91
-282.,Satisfactory,2024-09-10,91
-284.,Dark Souls II,2014-03-11,91
-285.,Shovel Knight: Treasure Trove,2017-03-03,91
-286.,Mario Kart DS,2005-11-14,91
-286.,Call of Duty,2003-10-29,91
-290.,Assassin's Creed II,2009-11-17,90
-291.,Balatro,2024-02-20,90
-291.,Animal Well,2024-05-09,90
-293.,Project Gotham Racing 2,2003-11-18,90
-294.,Animal Crossing: New Horizons,2020-03-20,90
-295.,The Sims 2,2004-09-14,90
-296.,Final Fantasy XIV: Shadowbringers,2019-07-02,90
-297.,Forza Horizon 6,2026-05-19,90
-298.,World of Warcraft: Cataclysm,2010-12-07,90
-299.,Bayonetta,2010-01-05,90
-300.,Diablo III: Ultimate Evil Edition,2014-08-19,90
-301.,ICO,2001-09-25,90
-302.,Tom Clancy's Ghost Recon Advanced Warfighter,2006-03-09,90
-303.,World of Goo,2008-10-12,90
-304.,Mario & Luigi: Superstar Saga,2003-11-17,90
-305.,Hollow Knight: Silksong,2025-09-04,90
-306.,Slay the Princess,2023-10-23,90
-307.,Syphon Filter,1999-02-17,90
-307.,Marvel vs. Capcom 2,2000-06-29,90
-307.,Ape Escape,1999-06-22,90
-307.,Tony Hawk's Underground,2003-10-27,90
-311.,Mario & Luigi: Bowser's Inside Story,2009-09-14,90
-312.,Trials Evolution,2012-04-18,90
-313.,Grand Theft Auto IV: The Lost and Damned,2009-02-17,90
-314.,FIFA Soccer 12,2011-09-27,90
-316.,Ratchet & Clank: Going Commando,2003-11-11,90
-316.,NBA Street Vol. 2,2003-04-28,90
-316.,Black & White,2001-03-26,90
-316.,FIFA Soccer 10,2009-10-20,90
-320.,The Legend of Zelda: The Wind Waker HD,2013-09-20,90
-321.,Portal,2007-10-10,90
-322.,The Legend of Zelda: Phantom Hourglass,2007-10-01,90
-323.,NHL 2001,2000-09-28,90
-326.,Advance Wars: Dual Strike,2005-08-22,90
-327.,Marvel's Spider-Man 2,2023-10-20,90
-328.,MLB 11: The Show,2011-03-08,90
-329.,NieR: Automata - Become as Gods Edition,2018-06-26,90
-330.,Mina the Hollower,2026-05-29,90
-331.,Jak and Daxter: The Precursor Legacy,2001-12-04,90
-332.,Star Wars Rogue Leader: Rogue Squadron II,2001-11-18,90
-333.,NCAA Football 2002,2001-07-23,90
-333.,Deus Ex,2000-06-23,90
-338.,Panzer Dragoon Orta,2003-01-12,90
-339.,Portal: Still Alive,2008-10-22,90
-340.,Half-Life 2: Episode Two,2007-10-10,90
-341.,Elden Ring: Tarnished Edition,2026-08-28,90
-342.,Shin Megami Tensei: Persona 4,2008-12-09,90
-343.,Hollow Knight,2018-06-12,90
-344.,MLB 09: The Show,2009-03-03,90
-346.,Ori and the Will of the Wisps,2020-03-11,90
-347.,Trails in the Sky 2nd Chapter,2026-09-17,90
-348.,MVP Baseball 2004,2004-03-09,90
-348.,Sid Meier's Civilization III,2001-10-30,90
-348.,WWF SmackDown! 2: Know Your Role,2000-11-20,90
-352.,The Last of Us Part II Remastered,2024-01-19,90
-353.,DAVE THE DIVER,2023-06-28,90
-354.,LIMBO,2010-07-21,90
-355.,Mark of the Ninja,2012-09-07,90
-355.,Silent Hunter III,2005-03-15,90
-357.,Chained Echoes,2022-12-08,90
-358.,Super Meat Boy,2010-10-20,90
-359.,Dead Space 2,2011-01-25,90
-360.,Pikmin 2,2004-08-30,90
-361.,Okami HD,2012-10-30,90
-362.,Geometry Wars: Retro Evolved 2,2008-07-30,90
-363.,Sid Meier's Civilization V,2010-09-21,90
-364.,Super Mario 3D Land,2011-11-13,90
-367.,The Stanley Parable: Ultra Deluxe,2022-04-27,90
-369.,Metroid Prime 3: Corruption,2007-08-27,90
-370.,Monster Hunter: World,2018-01-26,90
-373.,Dota 2,2013-07-09,90
-374.,TimeSplitters 2,2002-10-08,90
-375.,Guild Wars 2,2012-08-28,90
-376.,Forza Motorsport 2,2007-05-29,90
-377.,Pushmo,2011-12-08,90
-378.,Freedom Force,2002-03-24,90
-379.,FIFA Soccer 13,2012-09-25,90
-381.,Into the Breach,2018-02-27,90
-382.,Chicory: A Colorful Tale,2021-06-10,90
-382.,Sekiro: Shadows Die Twice,2019-03-22,90
-382.,Tekken 8,2024-01-26,90
-385.,GTR 2,2006-09-29,90
-386.,Total War: Shogun 2,2011-03-15,90
-387.,Empire: Total War,2009-03-03,90
-388.,NBA 2K12,2011-10-04,90
-388.,Astro Bot Rescue Mission,2018-10-02,90
-388.,Bayonetta + Bayonetta 2,2018-02-16,90
-388.,Final Fantasy VIII,1999-09-07,90
+275.,Queen's Domain,2026-10-30,91
+276.,Disco Elysium,2019-10-15,91
+277.,World Soccer Winning Eleven 8 International,2005-02-01,91
+278.,The Legend of Zelda: A Link Between Worlds,2013-11-22,91
+280.,Castlevania: Circle of the Moon,2001-06-10,91
+281.,Resident Evil 2,2019-01-25,91
+282.,Donkey Kong Bananza,2025-07-17,91
+283.,Satisfactory,2024-09-10,91
+285.,Dark Souls II,2014-03-11,91
+286.,Shovel Knight: Treasure Trove,2017-03-03,91
+287.,Mario Kart DS,2005-11-14,91
+287.,Call of Duty,2003-10-29,91
+291.,Assassin's Creed II,2009-11-17,90
+292.,Animal Well,2024-05-09,90
+292.,Balatro,2024-02-20,90
+294.,Project Gotham Racing 2,2003-11-18,90
+295.,Animal Crossing: New Horizons,2020-03-20,90
+296.,The Sims 2,2004-09-14,90
+297.,Final Fantasy XIV: Shadowbringers,2019-07-02,90
+298.,Forza Horizon 6,2026-05-19,90
+299.,World of Warcraft: Cataclysm,2010-12-07,90
+300.,Bayonetta,2010-01-05,90
+301.,Diablo III: Ultimate Evil Edition,2014-08-19,90
+302.,ICO,2001-09-25,90
+303.,Tom Clancy's Ghost Recon Advanced Warfighter,2006-03-09,90
+304.,World of Goo,2008-10-12,90
+305.,Mario & Luigi: Superstar Saga,2003-11-17,90
+306.,Hollow Knight: Silksong,2025-09-04,90
+307.,Slay the Princess,2023-10-23,90
+308.,Marvel vs. Capcom 2,2000-06-29,90
+308.,Syphon Filter,1999-02-17,90
+308.,Tony Hawk's Underground,2003-10-27,90
+308.,Ape Escape,1999-06-22,90
+312.,Mario & Luigi: Bowser's Inside Story,2009-09-14,90
+313.,Trials Evolution,2012-04-18,90
+314.,Grand Theft Auto IV: The Lost and Damned,2009-02-17,90
+315.,FIFA Soccer 12,2011-09-27,90
+317.,Black & White,2001-03-26,90
+317.,Ratchet & Clank: Going Commando,2003-11-11,90
+317.,NBA Street Vol. 2,2003-04-28,90
+317.,FIFA Soccer 10,2009-10-20,90
+321.,The Legend of Zelda: The Wind Waker HD,2013-09-20,90
+322.,Portal,2007-10-10,90
+323.,The Legend of Zelda: Phantom Hourglass,2007-10-01,90
+324.,NHL 2001,2000-09-28,90
+327.,Advance Wars: Dual Strike,2005-08-22,90
+328.,Marvel's Spider-Man 2,2023-10-20,90
+329.,MLB 11: The Show,2011-03-08,90
+330.,NieR: Automata - Become as Gods Edition,2018-06-26,90
+331.,Mina the Hollower,2026-05-29,90
+332.,Jak and Daxter: The Precursor Legacy,2001-12-04,90
+333.,Star Wars Rogue Leader: Rogue Squadron II,2001-11-18,90
+334.,Deus Ex,2000-06-23,90
+334.,NCAA Football 2002,2001-07-23,90
+339.,Panzer Dragoon Orta,2003-01-12,90
+340.,Portal: Still Alive,2008-10-22,90
+341.,Half-Life 2: Episode Two,2007-10-10,90
+342.,Elden Ring: Tarnished Edition,2026-08-28,90
+343.,Shin Megami Tensei: Persona 4,2008-12-09,90
+344.,Hollow Knight,2018-06-12,90
+345.,MLB 09: The Show,2009-03-03,90
+347.,Ori and the Will of the Wisps,2020-03-11,90
+348.,Trails in the Sky 2nd Chapter,2026-09-17,90
+349.,WWF SmackDown! 2: Know Your Role,2000-11-20,90
+349.,Sid Meier's Civilization III,2001-10-30,90
+349.,WWF SmackDown! 2: Know Your Role,2000-11-20,90
+349.,Sid Meier's Civilization III,2001-10-30,90
+353.,The Last of Us Part II Remastered,2024-01-19,90
+354.,DAVE THE DIVER,2023-06-28,90
+355.,LIMBO,2010-07-21,90
+356.,Mark of the Ninja,2012-09-07,90
+356.,Silent Hunter III,2005-03-15,90
+358.,Chained Echoes,2022-12-08,90
+359.,Super Meat Boy,2010-10-20,90
+360.,Dead Space 2,2011-01-25,90
+361.,Pikmin 2,2004-08-30,90
+362.,Okami HD,2012-10-30,90
+363.,Geometry Wars: Retro Evolved 2,2008-07-30,90
+364.,Sid Meier's Civilization V,2010-09-21,90
+365.,Super Mario 3D Land,2011-11-13,90
+368.,The Stanley Parable: Ultra Deluxe,2022-04-27,90
+371.,Metroid Prime 3: Corruption,2007-08-27,90
+372.,Monster Hunter: World,2018-01-26,90
+374.,Dota 2,2013-07-09,90
+375.,TimeSplitters 2,2002-10-08,90
+376.,Guild Wars 2,2012-08-28,90
+377.,Forza Motorsport 2,2007-05-29,90
+378.,Pushmo,2011-12-08,90
+379.,Freedom Force,2002-03-24,90
+380.,FIFA Soccer 13,2012-09-25,90
+382.,Into the Breach,2018-02-27,90
+383.,Tekken 8,2024-01-26,90
+383.,Chicory: A Colorful Tale,2021-06-10,90
+383.,Sekiro: Shadows Die Twice,2019-03-22,90
+386.,GTR 2,2006-09-29,90
+387.,Total War: Shogun 2,2011-03-15,90
+388.,Empire: Total War,2009-03-03,90
+389.,Bayonetta + Bayonetta 2,2018-02-16,90
+389.,Astro Bot Rescue Mission,2018-10-02,90
+389.,NBA 2K12,2011-10-04,90
+389.,Final Fantasy VIII,1999-09-07,90
